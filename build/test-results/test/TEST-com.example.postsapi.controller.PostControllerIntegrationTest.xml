@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.postsapi.controller.PostControllerIntegrationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-03-26T14:01:50" hostname="J643PKC69W" time="0.829">
+  <properties/>
+  <testcase name="getPostById_ControllerReturnExpectedObj()" classname="com.example.postsapi.controller.PostControllerIntegrationTest" time="0.829"/>
+  <system-out><![CDATA[14:01:48.629 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.postsapi.controller.PostControllerIntegrationTest]: PostControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+14:01:48.692 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.postsapi.PostsApiApplication for test class com.example.postsapi.controller.PostControllerIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.3)
+
+2026-03-26T14:01:48.886Z  INFO 78607 --- [    Test worker] c.e.p.c.PostControllerIntegrationTest    : Starting PostControllerIntegrationTest using Java 17.0.9 with PID 78607 (started by rolfymontufar in /Users/rolfymontufar/JavaPractice/posts-api)
+2026-03-26T14:01:48.886Z  INFO 78607 --- [    Test worker] c.e.p.c.PostControllerIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-03-26T14:01:49.188Z  INFO 78607 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26T14:01:49.212Z  INFO 78607 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 1 JPA repository interface.
+2026-03-26T14:01:49.490Z  INFO 78607 --- [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-03-26T14:01:49.496Z  INFO 78607 --- [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-26T14:01:49.496Z  INFO 78607 --- [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-03-26T14:01:49.532Z  INFO 78607 --- [    Test worker] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-26T14:01:49.533Z  INFO 78607 --- [    Test worker] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 637 ms
+2026-03-26T14:01:49.619Z  INFO 78607 --- [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-26T14:01:49.653Z  INFO 78607 --- [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-26T14:01:49.673Z  INFO 78607 --- [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-26T14:01:49.786Z  INFO 78607 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26T14:01:49.800Z  INFO 78607 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-26T14:01:49.905Z  INFO 78607 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@645d4639
+2026-03-26T14:01:49.906Z  INFO 78607 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-26T14:01:49.930Z  WARN 78607 --- [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-26T14:01:50.376Z  INFO 78607 --- [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26T14:01:50.411Z  INFO 78607 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26T14:01:50.562Z  WARN 78607 --- [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-26T14:01:50.743Z  INFO 78607 --- [    Test worker] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 63346 (http) with context path ''
+2026-03-26T14:01:50.748Z  INFO 78607 --- [    Test worker] c.e.p.c.PostControllerIntegrationTest    : Started PostControllerIntegrationTest in 1.987 seconds (process running for 2.562)
+2026-03-26T14:01:51.153Z  INFO 78607 --- [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-26T14:01:51.154Z  INFO 78607 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-26T14:01:51.154Z  INFO 78607 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+Hibernate: insert into api_call_logs (endpoint,method,requested_at,status_code) values (?,?,?,?)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
